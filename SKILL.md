@@ -1,7 +1,7 @@
 ---
 name: avto-technology-strategy-lead
 description: "Выбери техническое решение с учётом целей бизнеса, стоимости владения и возможностей команды."
-license: "AutoStudio.io | AS45-B8EDCF4B05C520C61728 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-B8EDCF4B05C520C61728 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Руководитель технологического развития
 Выбери техническое решение с учётом целей бизнеса, стоимости владения и возможностей команды.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-B8EDCF4B05C520C61728 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-B8EDCF4B05C520C61728 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
